@@ -149,6 +149,22 @@
       ],
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.md307digital",
       "hideInFaceId": ""
+    },
+    {
+      "name": "new2",
+      "tagline": "",
+      "variants": [
+        {
+          "name": "Normal",
+          "image": "https://raw.githubusercontent.com/abdallahwer43/easetick-content/main/images/1796673912421.png"
+        },
+        {
+          "name": "AOD",
+          "image": "https://raw.githubusercontent.com/abdallahwer43/easetick-content/main/images/1796673919101.png"
+        }
+      ],
+      "playStoreUrl": "",
+      "hideInFaceId": ""
     }
   ]
 }
