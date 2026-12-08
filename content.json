@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "appName": "EaseTick",
+  "appName": "EaseTick Watch Faces",
   "tagline": "Watch faces that make every glance easier.",
   "bio": "EaseTick designs clean, readable smartwatch faces with the details that matter on your wrist: time, health, battery and weather at a glance. Every design is built to be easy on the eyes and easy to make your own.",
   "customizeNote": "Menu names can differ a little between watch brands.",
@@ -34,11 +34,11 @@
       "variants": [
         {
           "name": "Normal",
-          "image": "https://raw.githubusercontent.com/abdallahwer43/easetick-content/main/images/1796599934759.png"
+          "image": "assets/faces/segment_light.png"
         },
         {
           "name": "AOD",
-          "image": "https://raw.githubusercontent.com/abdallahwer43/easetick-content/main/images/1796599939483.png"
+          "image": "assets/faces/segment_dark.png"
         }
       ],
       "features": [
@@ -119,52 +119,8 @@
           "description": "Press the watch button or tap the face to apply your changes."
         }
       ],
-      "gallery": [
-        {
-          "image": "https://raw.githubusercontent.com/abdallahwer43/easetick-content/main/images/1796644943383.png",
-          "title": "wer",
-          "description": "werqwe"
-        },
-        {
-          "image": "https://raw.githubusercontent.com/abdallahwer43/easetick-content/main/images/1796644957314.png",
-          "title": "wer2",
-          "description": "werqwe2"
-        }
-      ]
+      "gallery": []
     }
   ],
-  "otherDesigns": [
-    {
-      "name": "new",
-      "tagline": "",
-      "variants": [
-        {
-          "name": "Normal",
-          "image": "https://raw.githubusercontent.com/abdallahwer43/easetick-content/main/images/1796599724445.png"
-        },
-        {
-          "name": "AOD",
-          "image": "https://raw.githubusercontent.com/abdallahwer43/easetick-content/main/images/1796599730142.png"
-        }
-      ],
-      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.md307digital",
-      "hideInFaceId": ""
-    },
-    {
-      "name": "new2",
-      "tagline": "",
-      "variants": [
-        {
-          "name": "Normal",
-          "image": "https://raw.githubusercontent.com/abdallahwer43/easetick-content/main/images/1796673912421.png"
-        },
-        {
-          "name": "AOD",
-          "image": "https://raw.githubusercontent.com/abdallahwer43/easetick-content/main/images/1796673919101.png"
-        }
-      ],
-      "playStoreUrl": "",
-      "hideInFaceId": ""
-    }
-  ]
+  "otherDesigns": []
 }
